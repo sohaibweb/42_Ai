@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 
 
-def find_the_redheads(dupont_family: dict) -> list(str):
+def find_the_redheads(dupont_family: dict[str, str]) -> list[str]:
     arr = []
     for key, value in dupont_family.items():
         if value == "red":

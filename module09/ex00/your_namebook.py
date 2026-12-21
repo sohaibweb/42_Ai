@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 
 
-def array_of_names(persons: dict) -> list(str):
+def array_of_names(persons: dict[str, str]) -> list[str]:
     arr = []
     for key, value in persons.items():
         key_value = key.capitalize() + " " + value

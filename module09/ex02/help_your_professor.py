@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 
-def average(class_3: dict) -> int | float:
+def average(class_3: dict[str, int]) -> int | float:
     total = 0
     for value in class_3.values():
         total += int(value)

@@ -1,15 +1,15 @@
 #!/usr/bin/env python
 
 
-def famous_births(persons: dict) -> str:
+def famous_births(persons: dict[str, dict[str, str]]) -> None:
     new_persons = sorted(
         persons.values(),
         key=lambda data: data["date_of_birth"]
     )
 
-    for persons in new_persons:
-        print(f"{persons['name']} is a great scientist born in "
-              f"{persons['date_of_birth']}.")
+    for person in new_persons:
+        print(f"{person['name']} is a great scientist born in "
+              f"{person['date_of_birth']}.")
 
 
 if __name__ == "__main__":
