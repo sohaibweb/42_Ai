@@ -2,6 +2,7 @@
 
 def upcase_it(string: str) -> str:
     return string.upper()
+    print("t00")
 
 
 if __name__ == "__main__":

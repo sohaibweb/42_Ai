@@ -1,0 +1,22 @@
+#!/usr/bin/env python
+
+
+def famous_births(persons: dict) -> str:
+    new_persons = sorted(
+        persons.values(),
+        key=lambda data: data["date_of_birth"]
+    )
+
+    for persons in new_persons:
+        print(f"{persons['name']} is a great scientist born in "
+              f"{persons['date_of_birth']}.")
+
+
+if __name__ == "__main__":
+    women_scientists = {
+        "ada": {"name": "Ada Lovelace", "date_of_birth": "1815"},
+        "cecilia": {"name": "Cecila Payne", "date_of_birth": "1900"},
+        "lise": {"name": "Lise Meitner", "date_of_birth": "1878"},
+        "grace": {"name": "Grace Hopper", "date_of_birth": "1906"}
+    }
+    famous_births(women_scientists)
